@@ -1,0 +1,344 @@
+[
+  {
+    "query": "el check in emta?",
+    "expected_knowledge_id": "kb_3764df677a26",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "متى تسجيل الدخول؟",
+    "expected_knowledge_id": "kb_3764df677a26",
+    "language": "arabic"
+  },
+  {
+    "query": "what time can I check in?",
+    "expected_knowledge_id": "kb_3764df677a26",
+    "language": "english"
+  },
+  {
+    "query": "check out emta?",
+    "expected_knowledge_id": "kb_f80c9b3d7fc6",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "متى تسجيل الخروج؟",
+    "expected_knowledge_id": "kb_f80c9b3d7fc6",
+    "language": "arabic"
+  },
+  {
+    "query": "what time is checkout?",
+    "expected_knowledge_id": "kb_f80c9b3d7fc6",
+    "language": "english"
+  },
+  {
+    "query": "فين الفندق؟",
+    "expected_knowledge_id": "kb_fb2f159a885a",
+    "language": "arabic"
+  },
+  {
+    "query": "el hotel fein?",
+    "expected_knowledge_id": "kb_fb2f159a885a",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "where is the hotel located?",
+    "expected_knowledge_id": "kb_fb2f159a885a",
+    "language": "english"
+  },
+  {
+    "query": "ezay aroo7 el camp?",
+    "expected_knowledge_id": "kb_15bad3f3ea38",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "ازاي اوصل للكَمب؟",
+    "expected_knowledge_id": "kb_15bad3f3ea38",
+    "language": "arabic"
+  },
+  {
+    "query": "how can I reach the camp?",
+    "expected_knowledge_id": "kb_15bad3f3ea38",
+    "language": "english"
+  },
+  {
+    "query": "what rooms do you have?",
+    "expected_knowledge_id": "kb_04194fa27eb9",
+    "language": "english"
+  },
+  {
+    "query": "ايه انواع الاقامة عندكم؟",
+    "expected_knowledge_id": "kb_04194fa27eb9",
+    "language": "arabic"
+  },
+  {
+    "query": "3andoko rooms wala tents?",
+    "expected_knowledge_id": "kb_04194fa27eb9",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "how many people can the rooms accommodate?",
+    "expected_knowledge_id": "kb_72472929b0c0",
+    "language": "english"
+  },
+  {
+    "query": "الغرف بتشيل كام شخص؟",
+    "expected_knowledge_id": "kb_72472929b0c0",
+    "language": "arabic"
+  },
+  {
+    "query": "what amenities are available in the rooms?",
+    "expected_knowledge_id": "kb_e99d8ba0dc15",
+    "language": "english"
+  },
+  {
+    "query": "what is your cancellation policy?",
+    "expected_knowledge_id": "kb_a24645a17add",
+    "language": "english"
+  },
+  {
+    "query": "سياسة الالغاء ايه؟",
+    "expected_knowledge_id": "kb_a24645a17add",
+    "language": "arabic"
+  },
+  {
+    "query": "el cancellation fees eh?",
+    "expected_knowledge_id": "kb_a24645a17add",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "are pets allowed?",
+    "expected_knowledge_id": "kb_e5b6eaacc4b4",
+    "language": "english"
+  },
+  {
+    "query": "ينفع اجيب حيوانات؟",
+    "expected_knowledge_id": "kb_e5b6eaacc4b4",
+    "language": "arabic"
+  },
+  {
+    "query": "is alcohol allowed?",
+    "expected_knowledge_id": "kb_e024136c8645",
+    "language": "english"
+  },
+  {
+    "query": "what payment methods do you accept?",
+    "expected_knowledge_id": "kb_055ead2f89ae",
+    "language": "english"
+  },
+  {
+    "query": "الدفع بيكون ازاي؟",
+    "expected_knowledge_id": "kb_055ead2f89ae",
+    "language": "arabic"
+  },
+  {
+    "query": "momken adfa3 instapay?",
+    "expected_knowledge_id": "kb_055ead2f89ae",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "do you provide breakfast?",
+    "expected_knowledge_id": "kb_dd04e8c6c8d4",
+    "language": "english"
+  },
+  {
+    "query": "الفطار موجود؟",
+    "expected_knowledge_id": "kb_dd04e8c6c8d4",
+    "language": "arabic"
+  },
+  {
+    "query": "el breakfast included?",
+    "expected_knowledge_id": "kb_0a82cb1e9e3d",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "what kind of food do you serve?",
+    "expected_knowledge_id": "kb_ab89c1056190",
+    "language": "english"
+  },
+  {
+    "query": "عندكم اكل نباتي؟",
+    "expected_knowledge_id": "kb_8b27c22ac921",
+    "language": "arabic"
+  },
+  {
+    "query": "can I bring my own food?",
+    "expected_knowledge_id": "kb_5fbdc1a8b330",
+    "language": "english"
+  },
+  {
+    "query": "fi electricity fel tents?",
+    "expected_knowledge_id": "kb_ce64eebd1f20",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "هل فيه كهربا في الخيام؟",
+    "expected_knowledge_id": "kb_ce64eebd1f20",
+    "language": "arabic"
+  },
+  {
+    "query": "is there electricity in the tents?",
+    "expected_knowledge_id": "kb_ce64eebd1f20",
+    "language": "english"
+  },
+  {
+    "query": "is there mobile network?",
+    "expected_knowledge_id": "kb_4af1accc7116",
+    "language": "english"
+  },
+  {
+    "query": "في شبكة موبايل؟",
+    "expected_knowledge_id": "kb_4af1accc7116",
+    "language": "arabic"
+  },
+  {
+    "query": "what activities do you have?",
+    "expected_knowledge_id": "kb_9c3d7bf4c565",
+    "language": "english"
+  },
+  {
+    "query": "ايه الانشطة اللي عندكم؟",
+    "expected_knowledge_id": "kb_9c3d7bf4c565",
+    "language": "arabic"
+  },
+  {
+    "query": "do you offer safari trips?",
+    "expected_knowledge_id": "kb_fa7661d3c6fd",
+    "language": "english"
+  },
+  {
+    "query": "في سفاري؟",
+    "expected_knowledge_id": "kb_fa7661d3c6fd",
+    "language": "arabic"
+  },
+  {
+    "query": "do you have day use?",
+    "expected_knowledge_id": "kb_dc8994b46917",
+    "language": "english"
+  },
+  {
+    "query": "يعني ايه day use؟",
+    "expected_knowledge_id": "kb_1db9692a2c07",
+    "language": "arabic"
+  },
+  {
+    "query": "can I stay after checkout?",
+    "expected_knowledge_id": "kb_b8ad17296cae",
+    "language": "english"
+  },
+  {
+    "query": "بعد checkout ينفع افضل؟",
+    "expected_knowledge_id": "kb_b8ad17296cae",
+    "language": "mixed"
+  },
+  {
+    "query": "what should I bring with me?",
+    "expected_knowledge_id": "kb_f059393d5d12",
+    "language": "english"
+  },
+  {
+    "query": "اخد معايا ايه؟",
+    "expected_knowledge_id": "kb_f059393d5d12",
+    "language": "arabic"
+  },
+  {
+    "query": "3ayz a3raf el breakfast included wala la2?",
+    "expected_knowledge_id": "kb_0a82cb1e9e3d",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "el hotel fein?",
+    "expected_knowledge_id": "kb_fb2f159a885a",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "feen el camp?",
+    "expected_knowledge_id": "kb_15bad3f3ea38",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "3andoko wifi?",
+    "expected_knowledge_id": "kb_f8c904d5a90b",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "momken a3raf el cancellation policy?",
+    "expected_knowledge_id": "kb_a24645a17add",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "momken ageeb 7ayawan ma3aya?",
+    "expected_knowledge_id": "kb_e5b6eaacc4b4",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "3andoko akl vegetarian?",
+    "expected_knowledge_id": "kb_8b27c22ac921",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "feen el check in?",
+    "expected_knowledge_id": "kb_3764df677a26",
+    "language": "franco_arabic"
+  },
+  {
+    "query": "الفطار داخل في سعر الغرفة؟",
+    "expected_knowledge_id": "kb_0a82cb1e9e3d",
+    "language": "arabic"
+  },
+  {
+    "query": "المكان فين بالظبط؟",
+    "expected_knowledge_id": "kb_fb2f159a885a",
+    "language": "arabic"
+  },
+  {
+    "query": "أقدر أوصل للكَمب إزاي؟",
+    "expected_knowledge_id": "kb_15bad3f3ea38",
+    "language": "arabic"
+  },
+  {
+    "query": "ينفع أجيب الأكل بتاعي معايا؟",
+    "expected_knowledge_id": "kb_5fbdc1a8b330",
+    "language": "arabic"
+  },
+  {
+    "query": "في كهربا في الخيام؟",
+    "expected_knowledge_id": "kb_ce64eebd1f20",
+    "language": "arabic"
+  },
+  {
+    "query": "ممكن أفضل شوية بعد الـcheck out؟",
+    "expected_knowledge_id": "kb_b8ad17296cae",
+    "language": "mixed"
+  },
+
+
+  {
+    "query": "el breakfast included في سعر الـroom؟",
+    "expected_knowledge_id": "kb_0a82cb1e9e3d",
+    "language": "mixed"
+  },
+  {
+    "query": "ممكن أعرف check in الساعة كام؟",
+    "expected_knowledge_id": "kb_3764df677a26",
+    "language": "mixed"
+  },
+  {
+    "query": "3ayz room le 3 people",
+    "expected_knowledge_id": "kb_72472929b0c0",
+    "language": "mixed"
+  },
+  {
+    "query": "في electricity في الـtents؟",
+    "expected_knowledge_id": "kb_ce64eebd1f20",
+    "language": "mixed"
+  },
+  {
+    "query": "ممكن أدفع بـInstapay؟",
+    "expected_knowledge_id": "kb_055ead2f89ae",
+    "language": "mixed"
+  },
+  {
+    "query": "عايز أعرف cancellation fees",
+    "expected_knowledge_id": "kb_a24645a17add",
+    "language": "mixed"
+  }
+]
